@@ -6361,6 +6361,7 @@ retry:
 	 * meaningful forward progress. Avoid false OOMs in this case.
 	 */
 	if (!memcg_full_walk) {
+		sc->priority = initial_priority;
 		memcg_full_walk = true;
 		goto retry;
 	}
