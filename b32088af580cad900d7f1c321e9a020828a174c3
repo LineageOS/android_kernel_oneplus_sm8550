@@ -16,6 +16,24 @@
       "message": "If this was included for richtap/awinic haptics, you could always pick https://github.com/Tomoms/android_kernel_motorola_sm8475/commit/df2de7712522b09aa3331b7954751d822ce5d0f6",
       "revId": "b32088af580cad900d7f1c321e9a020828a174c3",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "46cffca5_7ce915be",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 13648
+      },
+      "writtenOn": "2026-12-08T16:35:13Z",
+      "side": 1,
+      "message": "Well, it was, in my case. Too late already.",
+      "parentUuid": "843f3973_16fa092a",
+      "revId": "b32088af580cad900d7f1c321e9a020828a174c3",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
